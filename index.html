@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form HTML Super Lengkap - Bootstrap 5.3.8</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+    <div class="container my-5">
+        <div class="row justify-content-center">
+            <div class="col-md-8 col-lg-7">
+                
+                <div class="card shadow-sm border-0 p-4 bg-white rounded-3">
+                    <h2 class="text-center mb-4 text-primary fw-bold">Kompilasi Elemen Form HTML5 & Bootstrap 5</h2>
+                    
+                    <form action="/proses-data.php" method="POST" enctype="multipart/form-data">
+                        
+                        <fieldset class="border p-3 mb-4 rounded bg-light bg-opacity-50">
+                            <legend class="w-auto px-2 fs-5 fw-bold text-secondary">1. Input Teks & Keamanan</legend>
+                            
+                            <div class="mb-3">
+                                <label for="nama" class="form-label fw-medium">Teks Biasa (Nama Lengkap):</label>
+                                <input type="text" class="form-control" id="nama" name="nama" placeholder="Masukkan nama Anda" required maxlength="50">
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="sandi" class="form-label fw-medium">Password:</label>
+                                <input type="password" class="form-control" id="sandi" name="sandi" placeholder="Masukkan password" required minlength="8">
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="email" class="form-label fw-medium">Email:</label>
+                                <input type="email" class="form-control" id="email" name="email" placeholder="contoh@domain.com" required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="telepon" class="form-label fw-medium">Nomor Telepon (Tel):</label>
+                                <input type="tel" class="form-control" id="telepon" name="telepon" placeholder="08123456789" pattern="[0-9]{10,13}">
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="website" class="form-label fw-medium">URL / Website:</label>
+                                <div class="input-group">
+                                    <span class="input-group-text">https://</span>
+                                    <input type="url" class="form-control" id="website" name="website" placeholder="google.com">
+                                </div>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="cari" class="form-label fw-medium">Pencarian (Search):</label>
+                                <input type="search" class="form-control" id="cari" name="cari" placeholder="Kata kunci pencarian...">
+                            </div>
+                        </fieldset>
+
+                        <fieldset class="border p-3 mb-4 rounded bg-light bg-opacity-50">
+                            <legend class="w-auto px-2 fs-5 fw-bold text-secondary">2. Angka, Nilai, & Range</legend>
+
+                            <div class="mb-3">
+                                <label for="umur" class="form-label fw-medium">Angka (Number) - Umur:</label>
+                                <input type="number" class="form-control" id="umur" name="umur" min="17" max="100" value="20">
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="kepuasan" class="form-label fw-medium">Range (Skala 1-10):</label>
+                                <div class="d-flex align-items-center gap-3">
+                                    <input type="range" class="form-range" id="kepuasan" name="kepuasan" min="1" max="10" value="5" oninput="this.nextElementSibling.innerText = this.value">
+                                    <span class="badge bg-primary fs-6" style="min-width: 35px;">5</span>
+                                </div>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="warna" class="form-label fw-medium">Pemilih Warna (Color Picker):</label>
+                                <input type="color" class="form-control form-control-color w-100" id="warna" name="warna" value="#0d6efd" title="Pilih warna">
+                            </div>
+                        </fieldset>
+
+                        <fieldset class="border p-3 mb-4 rounded bg-light bg-opacity-50">
+                            <legend class="w-auto px-2 fs-5 fw-bold text-secondary">3. Tanggal & Waktu</legend>
+
+                            <div class="row g-3 mb-3">
+                                <div class="col-sm-6">
+                                    <label for="tanggal" class="form-label fw-medium">Tanggal (Date):</label>
+                                    <input type="date" class="form-control" id="tanggal" name="tanggal">
+                                </div>
+                                <div class="col-sm-6">
+                                    <label for="waktu" class="form-label fw-medium">Waktu (Time):</label>
+                                    <input type="time" class="form-control" id="waktu" name="waktu">
+                                </div>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="tgl-waktu" class="form-label fw-medium">Tanggal & Waktu Lokal:</label>
+                                <input type="datetime-local" class="form-control" id="tgl-waktu" name="tgl-waktu">
+                            </div>
+
+                            <div class="row g-3">
+                                <div class="col-sm-6">
+                                    <label for="bulan" class="form-label fw-medium">Bulan (Month):</label>
+                                    <input type="month" class="form-control" id="bulan" name="bulan">
+                                </div>
+                                <div class="col-sm-6">
+                                    <label for="minggu" class="form-label fw-medium">Minggu (Week):</label>
+                                    <input type="week" class="form-control" id="minggu" name="minggu">
+                                </div>
+                            </div>
+                        </fieldset>
+
+                        <fieldset class="border p-3 mb-4 rounded bg-light bg-opacity-50">
+                            <legend class="w-auto px-2 fs-5 fw-bold text-secondary">4. Pilihan (Selection & Option)</legend>
+
+                            <div class="mb-3">
+                                <label class="form-label d-block fw-medium">Gender (Radio):</label>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" id="pria" name="gender" value="pria" checked>
+                                    <label class="form-check-label" for="pria">Pria</label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" id="wanita" name="gender" value="wanita">
+                                    <label class="form-check-label" for="wanita">Wanita</label>
+                                </div>
+                            </div>
+
+                            <div class="mb-3">
+                                <label class="form-label d-block fw-medium">Hobi (Checkbox):</label>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="checkbox" id="hobi1" name="hobi[]" value="coding">
+                                    <label class="form-check-label" for="hobi1">Coding</label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="checkbox" id="hobi2" name="hobi[]" value="gaming">
+                                    <label class="form-check-label" for="hobi2">Gaming</label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="checkbox" id="hobi3" name="hobi[]" value="reading">
+                                    <label class="form-check-label" for="hobi3">Membaca</label>
+                                </div>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="negara" class="form-label fw-medium">Negara (Select / Dropdown):</label>
+                                <select class="form-select" id="negara" name="negara">
+                                    <optgroup label="Asia Tenggara">
+                                        <option value="id" selected>Indonesia</option>
+                                        <option value="my">Malaysia</option>
+                                        <option value="sg">Singapura</option>
+                                    </optgroup>
+                                    <optgroup label="Benua Lain">
+                                        <option value="us">Amerika Serikat</option>
+                                        <option value="jp">Jepang</option>
+                                    </optgroup>
+                                </select>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="skill" class="form-label fw-medium">Keahlian (Multi-select - Tahan Ctrl):</label>
+                                <select class="form-select" id="skill" name="skill[]" multiple size="3">
+                                    <option value="html">HTML</option>
+                                    <option value="css">CSS</option>
+                                    <option value="js">JavaScript</option>
+                                    <option value="php">PHP</option>
+                                </select>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="browser" class="form-label fw-medium">Browser Favorit (Datalist):</label>
+                                <input class="form-control" list="browsers" id="browser" name="browser" placeholder="Pilih atau ketik...">
+                                <datalist id="browsers">
+                                    <option value="Google Chrome">
+                                    <option value="Mozilla Firefox">
+                                    <option value="Microsoft Edge">
+                                    <option value="Safari">
+                                    <option value="Opera">
+                                </datalist>
+                            </div>
+                        </fieldset>
+
+                        <fieldset class="border p-3 mb-4 rounded bg-light bg-opacity-50">
+                            <legend class="w-auto px-2 fs-5 fw-bold text-secondary">5. File & Teks Panjang</legend>
+
+                            <div class="mb-3">
+                                <label for="dokumen" class="form-label fw-medium">Unggah File (File Upload):</label>
+                                <input class="form-control" type="file" id="dokumen" name="dokumen" accept=".pdf, .jpg, .png" multiple>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="catatan" class="form-label fw-medium">Catatan / Pesan (Textarea):</label>
+                                <textarea class="form-control" id="catatan" name="catatan" rows="4" placeholder="Tuliskan pesan Anda di sini..."></textarea>
+                            </div>
+                        </fieldset>
+
+                        <input type="hidden" id="user_id" name="user_id" value="99123">
+                        <input type="hidden" id="token" name="token" value="xyz123456789">
+
+                        <div class="d-flex flex-wrap gap-2 pt-2">
+                            <button type="submit" class="btn btn-success px-4 fw-bold shadow-sm">Kirim Data</button>
+
+                            <button type="reset" class="btn btn-danger px-4 fw-bold shadow-sm">Reset Form</button>
+
+                            <button type="button" class="btn btn-primary px-4 fw-bold shadow-sm" onclick="alert('Tombol kustom Bootstrap diklik!')">Tombol Kustom</button>
+                        </div>
+
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
